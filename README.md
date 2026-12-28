@@ -2,7 +2,7 @@
 
 Soy **desarrollador web full stack** y **creador de contenido**. Construyo aplicaciones web, desde la interfaz de usuario hasta el despliegue en la nube.
 
-En **YouTube** publico tutoriales de programación paso a paso. En **YouTube Shorts**, **Instagram Reels**, **Facebook Reels** y **TikTok** comparto ejemplos de código e historias sobre el origen de las tecnologías que usamos a diario, también sobre definiciones de cosas que se ocupan en la programación.
+En **YouTube** publico tutoriales de programación paso a paso. En **YouTube Shorts**, **Instagram Reels**, **Facebook Reels** y **TikTok** comparto ejemplos de código, curiosidades e historias sobre el origen de las tecnologías, además de explicar de forma sencilla conceptos de programación, desarrollo web y el funcionamiento de distintas herramientas y lenguajes de programación.
 
 [![YouTube](https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@edu.developer1)
 [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edu.developer/)
