@@ -55,4 +55,4 @@ Visual Studio Code · Spring Tools for Eclipse · Postman · Git · GitHub
 | Patrón de diseño | Modelo-Vista-Controlador (MVC) |
 | Comunicación entre aplicaciones | Diseño e implementación de API REST |
 
-⭐ ¡Gracias por visitar mi perfil! Te invito a explorar mis repositorios y probar el código.
+⭐️ *¡Gracias por visitar mi perfil! No dudes en revisar mis repositorios.*\
